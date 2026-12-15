@@ -11,9 +11,9 @@ You can use this action to trigger an [Okteto Pipeline](https://okteto.com/blog/
 
 You can use this action to enable your CI/CD workflow in [Okteto](https://okteto.com).
 
-[This document](https://okteto.com/docs/tutorials/getting-started-with-pipelines/index.html) has more information on this workflow.
+[This document](https://www.okteto.com/docs/get-started/quickstart/) has more information on this workflow.
 
-The [Deploy Pipeline](https://github.com/okteto/pipeline) [GitHub action](https://github.com/okteto/actions) deploys your application based on the [Okteto Manifest](https://www.okteto.com/docs/reference/manifest/) present in your repository.
+The [Deploy Pipeline](https://github.com/okteto/pipeline) [GitHub action](https://github.com/okteto/actions) deploys your application based on the [Okteto Manifest](https://www.okteto.com/docs/reference/okteto-manifest/) present in your repository.
 
 Your application will be deployed to the namespace that you specified.
 
@@ -41,7 +41,7 @@ A list of variables to be used by the pipeline. If several variables are present
 
 ### `filename`
 
-The relative path within the repository to the pipeline file. If not specified the [default pipeline](https://okteto.com/docs/cloud/okteto-pipeline#customize-the-okteto-pipeline) is executed.
+The relative path within the repository to the pipeline file. If not specified the [default pipeline](https://www.okteto.com/docs/application-environments/deploy/#okteto-manifest-path-and-name) is executed.
 
 ### `log-level`
 
